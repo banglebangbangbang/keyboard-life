@@ -1,7 +1,10 @@
 # -*- mode: python ; coding: utf-8 -*-
+import os
 from PyInstaller.utils.hooks import collect_all
 
-datas = [('C:/Users/1/Desktop/键盘一生/icon.ico', '.')]
+ICON = 'icon.ico' if os.path.exists('icon.ico') else None
+
+datas = [('icon.ico', '.')] if ICON else []
 binaries = []
 hiddenimports = []
 tmp_ret = collect_all('customtkinter')
@@ -9,7 +12,7 @@ datas += tmp_ret[0]; binaries += tmp_ret[1]; hiddenimports += tmp_ret[2]
 
 
 a = Analysis(
-    ['C:/Users/1/Desktop/键盘一生/app.py'],
+    ['app.py'],
     pathex=[],
     binaries=binaries,
     datas=datas,
@@ -42,5 +45,5 @@ exe = EXE(
     target_arch=None,
     codesign_identity=None,
     entitlements_file=None,
-    icon=['C:/Users/1/Desktop/键盘一生/icon.ico'],
+    icon=ICON,
 )

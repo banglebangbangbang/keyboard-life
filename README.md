@@ -37,8 +37,11 @@ python app.py
 ## 打包
 
 ```bash
+pip install pyinstaller
 pyinstaller --noconfirm 键盘一生.spec
 ```
+
+`icon.ico` 为可选项：放到项目根目录会自动打包进 exe 和窗口图标，没有也不影响构建。
 
 ## 文件说明
 
@@ -48,7 +51,7 @@ pyinstaller --noconfirm 键盘一生.spec
 | `companion.py` | 早期控制台版（基础记录，仅作历史留存） |
 | `report.py` | 命令行查看数据库统计 |
 | `启动记录.bat` | 用 pythonw 启动 app.py |
-| `键盘一生.spec` | PyInstaller 打包配置 |
+| `键盘一生.spec` | PyInstaller 打包配置（相对路径，跨机器可用） |
 | `requirements.txt` | Python 依赖 |
 
 ## 注意
