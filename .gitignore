@@ -1,0 +1,15 @@
+# 本地数据（含个人使用记录，不上传）
+keyboard_life.db
+*.db
+*.db-journal
+
+# 构建产物
+__pycache__/
+*.pyc
+build/
+dist/
+*.exe
+
+# 截图与图标（二进制资源，按需手动添加）
+*.png
+*.ico

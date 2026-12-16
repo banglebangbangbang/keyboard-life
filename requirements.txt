@@ -1,0 +1,4 @@
+pynput
+pywin32
+psutil
+customtkinter
